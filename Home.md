@@ -1,14 +1,14 @@
 Welcome to the ipts-linux-new wiki!
 
-Welcome to the ipts-linux-new wiki!
-
-IPTS is now refactored. This repo is for supporting IPTS in v4.4.14
+IPTS is now refactored. This repo is for supporting IPTS in v4.9-rc3
 
 * BUILD
 
 enable IPTS feature by adding "CONFIG_INTEL_IPTS=m" in kernel configuration.
 For Chrome OS, You can do this by adding "CONFIG_INTEL_IPTS=m" in $TOP/chromeos/x86_64/common.config
-Normally you can use "make menuconfig" for platforms like Ubuntu, Fedora but they also have their own automated way of doing this. like "fakeroot debian/rules editconfigs"
+There will be separate repo for Chrome OS support.
+
+Normally you can use "make menuconfig" for platforms like Ubuntu, Fedora but they also have their own automated way of doing this. like "fakeroot debian/rules ......."
 
 * Preparation
 
@@ -18,11 +18,11 @@ Normally you can use "make menuconfig" for platforms like Ubuntu, Fedora but the
 
 IPTS uses GuC submission from i915 which requires GuC firmware. So please get DMC fw and GuC fw from [here](https://01.org/linuxgraphics/intel-linux-graphics-firmwares) or [here](http://git.kernel.org/cgit/linux/kernel/git/firmware/linux-firmware.git/tree/i915)
 push them into /lib/firmare/i915/
-make symbolic link to the firmwares
+make symbolic links to the firmwares.
 
 $ cd /lib/firmware/i915
-$ ln -s skl_dmc_ver1_26.bin skl_dmc_ver1.bin
-$ ln -s skl_guc_ver6_1.bin skl_guc_ver6.bin
+$ ln -s skl_dmc_ver1_26.bin skl_dmc_ver1.bin <= this is needed for some kernel like v4.4.14
+$ ln -s skl_guc_ver6_1.bin skl_guc_ver6.bin <= this is needed for some kernel like v4.4.14
 
 *** IPTS
 
