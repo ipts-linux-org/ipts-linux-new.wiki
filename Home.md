@@ -43,6 +43,16 @@ $ ln -s SurfaceTouchServicingDescriptorMSHW0078.bin vendor_desc.bin
 
 Test is done with kernel 4.9-rc1 with Ubuntu 16.04
 
+** Changing mode between single touch and multi touches
+
+multi to single
+
+$ echo 0 > /sys/kernel/debug/ipts/mode
+
+sing to multi
+
+$ echo 1 > /sys/kernel/debug/ipts/mode
+
 * issues
 
 ** hid-multitouch.c is not well written to support HID report from current surface pro 4. Still under debugging.
