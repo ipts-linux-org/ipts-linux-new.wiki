@@ -1,6 +1,6 @@
 Welcome to the ipts-linux-new wiki!
 
-IPTS is now refactored. This repo is for supporting IPTS in v4.9-rc3
+IPTS(Intel Precise Touch & Stylus) is now refactored. This repo is for supporting IPTS in v4.9-rc3
 
 * BUILD
 
