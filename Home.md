@@ -59,6 +59,8 @@ $ echo 1 > /sys/kernel/debug/ipts/mode
 
 ** i915 implementation is too much IPTS specific. More generic way to handle non-Linux GuC clients will be there.
 
+** IPTS should be able to handle i915(Gfx) hang. Recover after GFX hangs.
+
 ** MEI driver doesn't support callback for fixed clients so I created kernel thread which has a loop getting message using the blocking function(mei_cldev_recv()).
 
 ** HID set feature cannot be used at early stage. Since we are getting a case that requires "HID set feature" at early stage, it will be fixed.
